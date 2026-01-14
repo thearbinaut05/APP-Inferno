@@ -129,7 +129,7 @@
     "delayed-stream": "^1.0.0",
     "depd": "^2.0.0",
     "detect-indent": "^6.1.0",
-    "diff": "^5.2.0",
+    "diff": "^8.0.3",
     "dir-glob": "^3.0.1",
     "dunder-proto": "^1.0.1",
     "ecc-jsbn": "^0.1.2",
