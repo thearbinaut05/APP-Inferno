@@ -419,7 +419,7 @@
     "typechain": "^8.3.2",
     "typescript": "^5.8.3",
     "typical": "^4.0.0",
-    "undici": "^5.29.0",
+    "undici": "^6.23.0",
     "universalify": "^0.1.2",
     "unpipe": "^1.0.0",
     "uri-js": "^4.4.1",
